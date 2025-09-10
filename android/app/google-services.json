@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "914002840224",
+    "project_id": "mustaphaabdulrahman-247ba",
+    "storage_bucket": "mustaphaabdulrahman-247ba.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:914002840224:android:e9c3b4ac5bf34a261057c5",
+        "android_client_info": {
+          "package_name": "com.mustaphaabdulrahman.mustaphaabdulrahman"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDiz_TUdk6qVDHgZyEiTvKhClClae1uhpM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
